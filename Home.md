@@ -83,27 +83,42 @@
 ### Pour les Clients
 
 ✅ **Accès à +50 restaurants** depuis un seul numéro
+
 ✅ **Paiement mobile sécurisé** (plus besoin d'espèces)
+
 ✅ **Suivi en temps réel** de la commande
+
 ✅ **Service client réactif** via WhatsApp
+
 ✅ **Promotions exclusives** et programme fidélité
+
 ✅ **Notation restaurants** pour faire le bon choix
 
 ### Pour les Restaurants
 ✅ **+40% de visibilité** grâce à la plateforme
+
 ✅ **Réduction des coûts** de prise de commande téléphonique
+
 ✅ **Paiement garanti** via mobile money
+
 ✅ **Outils d'analyse** des ventes et clients
+
 ✅ **Marketing digital** inclus
+
 ✅ **Formation équipes** à la livraison
 
 ### Pour les Livreurs (Taxi-Motos)
 
 ✅ **Revenus supplémentaires** réguliers
+
 ✅ **Planning optimisé** via algorithme
+
 ✅ **Paiement immédiat** après livraison
+
 ✅ **Assurance accidents** incluse
+
 ✅ **Formation service client**
+
 ✅ **Système de notation** pour fidéliser
 
 ---
