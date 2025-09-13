@@ -81,7 +81,6 @@
 ## 5. PROPOSITION DE VALEUR POUR CHAQUE ACTEUR
 
 ### Pour les Clients
-
 ✅ **Accès à +50 restaurants** depuis un seul numéro
 
 ✅ **Paiement mobile sécurisé** (plus besoin d'espèces)
@@ -273,6 +272,151 @@
 - **Campagnes sensibilisation** sécurité routière
 - **Partenariat écoles** hôtelières
 
+## 14. PROCESSUS D'INSCRIPTION ET UTILISATION
+
+### Pour les Restaurants : Inscription Simplifiée
+
+#### Étape 1 : Contact Initial
+- **WhatsApp Business :** Envoyer "RESTAURANT" au +224 XXX XXX XXX
+- **Réponse automatique :** Formulaire d'inscription via Google Forms
+- **Visite terrain :** Un représentant visite le restaurant sous 48h
+
+#### Étape 2 : Création du Profil Restaurant
+**Documents requis :**
+- Registre de commerce
+- Photos du restaurant (3 minimum)
+- Autorisation sanitaire
+- Numéro Mobile Money du gérant
+
+**Interface de Gestion Menu :**
+- **Plateforme web simple** (comme un Google Forms avancé)
+- **Upload photos plats** depuis téléphone
+- **Prix et descriptions** en français/soussou
+- **Catégories automatiques** (entrées, plats, boissons)
+- **Gestion stock** simple (disponible/rupture)
+
+#### Étape 3 : Formation et Activation
+- **Formation 2h gratuite** sur l'utilisation
+- **Test commandes** avec l'équipe
+- **Activation compte** après validation qualité
+- **Support WhatsApp dédié** pour questions
+
+### Interface Restaurant - Exemple Concret
+
+**Menu Digital Automatisé :**
+```
+🍛 RESTAURANT CHEZ FATOU
+📍 Kipé, près du rond-point
+
+📋 MENU DU JOUR
+━━━━━━━━━━━━━━━━━━━
+
+🥘 PLATS PRINCIPAUX
+▸ Riz sauce arachide - 15,000 GNF
+▸ Riz au gras - 12,000 GNF  
+▸ Fouti fonio - 20,000 GNF
+▸ Poisson braisé - 25,000 GNF
+
+🥤 BOISSONS
+▸ Coca-Cola - 3,000 GNF
+▸ Jus Ananas - 5,000 GNF
+▸ Eau minérale - 2,000 GNF
+
+⏰ Temps préparation : 20-30 min
+🏍️ Zone livraison : Kipé, Ratoma, Centre
+
+Pour commander : Tapez le numéro du plat
+Ex: "1" pour Riz sauce arachide
+```
+
+### Pour les Clients : Accès Direct Automatisé
+
+#### Méthode 1 : QR Code Universel
+- **Un seul QR Code** imprimé partout
+- **Scan → WhatsApp** s'ouvre automatiquement
+- **Message pré-rempli** : "Bonjour, je veux commander"
+- **Déploiement :** Affiches, autocollants, cartes de visite
+
+#### Méthode 2 : Lien Court Mémorable
+- **URL simple :** wa.me/224XXXXXXX?text=COMMANDER
+- **Marketing :** Radio, TV, bouche-à-oreille
+- **Sur Facebook/Instagram :** Lien dans bio
+
+#### Méthode 3 : Référencement Automatique
+**Bot intelligent qui ajoute automatiquement :**
+- Nouveau client écrit → Ajouté à la base
+- **Pas besoin d'action manuelle** de votre part
+- Système de **tags automatiques** par quartier
+
+### Processus de Commande Client
+
+#### Interface Client - Exemple Pratique
+```
+👋 Salut ! Bienvenue sur CONAKRY FOOD CONNECT
+
+📍 D'abord, dis-moi ton quartier :
+1️⃣ Kipé
+2️⃣ Ratoma  
+3️⃣ Kaloum
+4️⃣ Matoto
+5️⃣ Autre (précise)
+
+[Client répond: "1"]
+
+🍽️ Super ! Voici les restaurants à Kipé :
+
+🥘 1. CHEZ FATOU (Note: 4.8⭐)
+   Spécialité : Cuisine locale
+   Délai : 20-30 min
+   
+🍕 2. PIZZA PALACE (Note: 4.6⭐)
+   Spécialité : Pizza/Fast-food  
+   Délai : 25-35 min
+
+🍛 3. RESTAURANT MODERNE (Note: 4.5⭐)
+   Spécialité : Cuisine internationale
+   Délai : 30-40 min
+
+Tape le numéro de ton choix !
+```
+
+### Système Technique Simplifié
+
+#### Côté Restaurant : Panel Web
+**Tableau de bord simple accessible via navigateur :**
+- **Gestion menu** : Ajouter/modifier plats
+- **Notifications commandes** : SMS + WhatsApp
+- **Historique ventes** : Statistiques de base
+- **Support client** : Chat direct avec équipe
+
+#### Côté Plateforme : Automation WhatsApp
+**Utilisation d'outils existants :**
+- **WhatsApp Business API** (officiel)
+- **Chatbot Tawk.to** ou **ManyChat** (intégration)
+- **Base de données** Google Sheets (début)
+- **Payments** API Orange Money/MTN
+
+#### Infrastructure de Démarrage
+```
+📱 WhatsApp Business API (gratuit 1000 msg/mois)
+🌐 Site web simple (WordPress + plugin)  
+📊 Google Sheets (base de données temporaire)
+💳 API Mobile Money (Orange/MTN)
+🚛 Google Maps API (calcul distances)
+```
+
+### Marketing d'Acquisition Automatisé
+
+#### Pour Restaurants
+- **Démarchage direct** avec présentation iPad
+- **Offre irrésistible** : 2 mois gratuits
+- **Bouche-à-oreille** : Prime parrainage 50,000 GNF
+
+#### Pour Clients  
+- **Campagne radio** avec numéro facile : "Envoyez FOOD au XXX"
+- **Flyers avec QR code** dans les universités
+- **Influenceurs locaux** avec code promo
+- **Google Ads** : "Livraison Conakry"
 ---
 
 ## CONCLUSION
@@ -286,4 +430,3 @@ Cette plateforme représente une opportunité unique de transformer le secteur d
 4. Lancer le pilote dans 2 quartiers de Conakry
 5. Lever les fonds nécessaires au lancement complet
 
-*"Ensemble, révolutionnons la livraison de nourriture à Conakry !"*
